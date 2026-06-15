@@ -1,0 +1,6 @@
+{
+  "name": "Локальная Нейросеть",
+  "description": "Локальная база знаний и нейросеть (20 ГБ) с обучением через Gemini API для оффлайн-сценариев: кулинария, электроника и выживание.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
